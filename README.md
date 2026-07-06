@@ -2,7 +2,7 @@
 
 Build with the Veo 3.1 Official API using APIDot: cURL, Node.js, polling, webhooks, pricing, and production notes in one GitHub repo.
 
-[Get API Key](https://apidot.ai/dashboard/api-key) | [API Docs](https://apidot.ai/docs/veo-3-1-official) | [Model Page](https://apidot.ai/models/veo-3-1-official) | [Main Examples](https://github.com/APIDotAI/apidot-examples)
+[Try on APIDot](https://apidot.ai/models/veo-3-1-official) | [Get API Key](https://apidot.ai/dashboard/api-key) | [API Docs](https://apidot.ai/docs/veo-3-1-official) | [Pricing](https://apidot.ai/pricing) | [Main Examples](https://github.com/APIDotAI/apidot-examples)
 
 ## Why this repo exists
 
